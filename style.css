@@ -1,0 +1,33 @@
+* { box-sizing: border-box; margin: 0; }
+body { font-family: "Segoe UI", system-ui, sans-serif; background: #f1f5f9; color: #0f172a; }
+header { background: #0f172a; color: #fff; padding: 18px 24px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+header h1 { font-size: 1.35rem; }
+header p { color: #94a3b8; font-size: .85rem; }
+main { max-width: 1300px; margin: auto; padding: 16px; display: grid; gap: 16px; }
+main > * { min-width: 0; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.btn { background: #2563eb; color: #fff; border: 0; border-radius: 6px; padding: 8px 14px; cursor: pointer; font: inherit; font-size: .9rem; }
+.btn.alt { background: #475569; }
+#message { background: #fee2e2; color: #991b1b; padding: 10px 14px; border-radius: 6px; }
+.card { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 3px #0001; min-width: 0; }
+.card h2 { font-size: 1rem; margin-bottom: 10px; }
+.filters { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; font-size: .9rem; }
+input, select { font: inherit; padding: 6px; border: 1px solid #cbd5e1; border-radius: 6px; }
+.slicer { width: 100%; display: flex; gap: 10px; align-items: baseline; }
+.slicer > span { width: 70px; font-weight: 600; }
+.slicer div { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { border: 1px solid #cbd5e1; background: #fff; border-radius: 99px; padding: 4px 12px; cursor: pointer; }
+.chip.on { background: #2563eb; border-color: #2563eb; color: #fff; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+.kpis .card span { color: #64748b; font-size: .85rem; }
+.kpis .card strong { display: block; font-size: 1.5rem; margin-top: 4px; }
+.kpis .card small { color: #64748b; }
+.grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.wide { grid-column: 1 / -1; }
+.chart { position: relative; height: 280px; }
+#insights { padding-left: 18px; line-height: 1.8; font-size: .92rem; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .9rem; }
+th, td { padding: 8px; border-bottom: 1px solid #e2e8f0; text-align: right; white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+@media (max-width: 800px) { .grid { grid-template-columns: minmax(0, 1fr); } }
